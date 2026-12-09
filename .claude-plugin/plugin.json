@@ -19,5 +19,9 @@
     "rentals"
   ],
   "icon": ".claude-plugin/icon.png",
-  "privacyPolicyUrl": "https://stackyardapp.com/privacy"
+  "privacyPolicyUrl": "https://stackyardapp.com/privacy",
+  "repository": "https://github.com/Joshuam324/stackyard-claude-plugin",
+  "supportUrl": "https://stackyardapp.com/support",
+  "documentationUrl": "https://stackyardapp.com/docs/ai-connector",
+  "termsOfServiceUrl": "https://stackyardapp.com/terms"
 }
