@@ -1,0 +1,23 @@
+{
+  "name": "stackyard",
+  "displayName": "Stackyard",
+  "version": "1.0.0",
+  "description": "Family money and small-business books in Claude: weekly transaction cleanup, month-end close for each business or rental, and a money checkup across every entity, using your Stackyard data.",
+  "author": {
+    "name": "Stackyard",
+    "url": "https://stackyardapp.com"
+  },
+  "homepage": "https://stackyardapp.com/docs/ai-connector",
+  "license": "MIT",
+  "keywords": [
+    "budgeting",
+    "bookkeeping",
+    "personal finance",
+    "small business",
+    "accounting",
+    "family",
+    "rentals"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://stackyardapp.com/privacy"
+}

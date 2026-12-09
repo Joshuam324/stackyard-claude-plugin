@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stackyard": {
+      "type": "http",
+      "url": "https://stackyardapp.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "stackyard",
+  "description": "Stackyard for Claude: family money and small-business books.",
+  "owner": {
+    "name": "Stackyard",
+    "url": "https://stackyardapp.com"
+  },
+  "plugins": [
+    {
+      "name": "stackyard",
+      "source": "./",
+      "description": "Family money and small-business books in Claude: weekly cleanup, month-end close and a money checkup, using your Stackyard data."
+    }
+  ]
+}
